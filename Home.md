@@ -1,2 +1,1 @@
-Welcome to the BloodSport wiki!
-poop
+TOM WRITE SOMETHING ABOUT US
